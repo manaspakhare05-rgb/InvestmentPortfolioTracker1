@@ -42,5 +42,4 @@ STOCK_OPTIONS = {
 selected_name = st.sidebar.selectbox(
     "Select Stock / Index", list(STOCK_OPTIONS.keys())
 )
-custom_ticker = (
-    st.sidebar.text_input("Or enter custom Yahoo Finance ticker (optional)", "")
+custom_ticker = st.sidebar.text_input("Or enter custom Yahoo Finance ticker (optional)", "").strip().upper()
